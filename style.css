@@ -1,56 +1,122 @@
+/* --- MBC DREAM THEME --- */
+
 body {
     font-family: Arial, sans-serif;
     text-align: center;
-    background-color: #f4f4f9;
-    padding: 20px;
+    background-color: #1a012d; /* Dark Purple/Black background */
+    color: #ffffff; /* White text for contrast */
+    padding: 0;
     margin: 0;
 }
 
 #content-area {
-    max-width: 400px; /* Keep it mobile-friendly */
-    margin: 50px auto;
-    background-color: #ffffff;
-    padding: 20px;
-    border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 450px;
+    margin: 0 auto; 
+    background-color: transparent; 
+    padding: 20px 20px 50px 20px;
 }
 
-button {
-    background-color: #007bff;
-    color: white;
-    border: none;
-    padding: 12px 20px;
-    font-size: 16px;
-    border-radius: 5px;
-    cursor: pointer;
+h1 {
+    color: #ffcc00; /* Gold color for main branding */
+    font-size: 32px;
+    font-weight: 900;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #ffffff;
+    font-size: 22px;
+    margin-top: 10px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+p {
+    color: #e0e0e0;
+    line-height: 1.5;
+}
+
+/* --- Dream Grid Styling (Step 1) --- */
+
+#dream-options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 12px; 
     margin-top: 20px;
 }
 
-/* Hide all other steps for now */
+.dream-btn {
+    /* Orange/Gold gradient */
+    background: linear-gradient(180deg, #ff9900, #ff4c00); 
+    color: white;
+    border: none;
+    padding: 20px 10px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: auto; 
+    margin: 0; 
+}
+
+.dream-btn .icon {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+/* --- Form (Step 2) and Input Styling --- */
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group input {
+    width: 90%;
+    padding: 12px;
+    border: 1px solid #ff9900; /* Gold border */
+    background-color: #33144d; /* Dark background for inputs */
+    color: #ffffff;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.input-group input:focus {
+    border-color: #ffcc00;
+    outline: none;
+}
+
+/* --- Button Styling (General) --- */
+
+button {
+    /* Subscription style button (Red/Purple gradient) */
+    background: linear-gradient(180deg, #b91d73, #57008a); 
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 25px;
+    width: 95%; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* WhatsApp Button needs to be green */
+#whatsapp-link button {
+    background-color: #25D366; 
+}
+
+
+/* Ensure sections that are not step 1 are hidden */
 #step-2-form,
 #step-3-spin,
 #step-4-reward {
     display: none; 
-}
-/* Add to style.css */
-
-.input-group {
-    margin-bottom: 15px;
-    text-align: left; /* Align labels left */
-}
-
-.input-group label {
-    display: block; /* Make label take up full width */
-    margin-bottom: 5px;
-    font-weight: bold;
-}
-
-.input-group input[type="text"],
-.input-group input[type="tel"] {
-    width: 90%; /* Adjust to fit well within the container */
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    box-sizing: border-box; /* Important for padding/border not affecting total width */
-    font-size: 16px;
 }
