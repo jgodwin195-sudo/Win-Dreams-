@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f9;
+    padding: 20px;
+    margin: 0;
+}
+
+#content-area {
+    max-width: 400px; /* Keep it mobile-friendly */
+    margin: 50px auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+/* Hide all other steps for now */
+#step-2-form,
+#step-3-spin,
+#step-4-reward {
+    display: none; 
+}
+/* Add to style.css */
+
+.input-group {
+    margin-bottom: 15px;
+    text-align: left; /* Align labels left */
+}
+
+.input-group label {
+    display: block; /* Make label take up full width */
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.input-group input[type="text"],
+.input-group input[type="tel"] {
+    width: 90%; /* Adjust to fit well within the container */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Important for padding/border not affecting total width */
+    font-size: 16px;
+}

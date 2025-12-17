@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WIN DREAMS Giveaway</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <main id="content-area">
+        
+        <section id="step-1-welcome">
+            <img src="https://via.placeholder.com/400x150/57008a/ffffff?text=WIN+DREAMS+BIG+WINNER" alt="Win Dream Header Banner" style="width: 100%; border-radius: 8px; margin-bottom: 20px;">
+            
+            <h1 style="font-size: 28px; margin-bottom: 5px;">WIN DREAMS</h1> 
+            <p style="font-size: 1.1em; color: #ff9900; font-weight: bold; margin-bottom: 25px;">ONLY A FEW DAYS LEFT FOR $1,000,000!</p>
+            
+            <h2>What is your DREAM?</h2>
+            
+            <div id="dream-options-grid">
+                <button class="dream-btn" data-dream="Cash">
+                    <span class="icon">💸</span> CASH
+                </button>
+                
+                <button class="dream-btn" data-dream="Car">
+                    <span class="icon">🚗</span> CAR
+                </button>
+                
+                <button class="dream-btn" data-dream="House">
+                    <span class="icon">🏠</span> HOUSE
+                </button>
+                
+                <button class="dream-btn" data-dream="Hajj">
+                    <span class="icon">🕋</span> HAJJ
+                </button>
+                
+                <button class="dream-btn" data-dream="Education">
+                    <span class="icon">📚</span> EDUCATION
+                </button>
+                
+                <button class="dream-btn" data-dream="Business">
+                    <span class="icon">💼</span> BUSINESS
+                </button>
+                
+                <button class="dream-btn" data-dream="Marriage">
+                    <span class="icon">💍</span> MARRIAGE
+                </button>
+                
+                <button class="dream-btn" data-dream="Other">
+                    <span class="icon">⭐</span> OTHER
+                </button>
+            </div>
+            
+        </section>
+
+        <section id="step-2-form" style="display: none;"> 
+            <h2 style="color: #ffcc00; font-size: 24px;">Be our next Millionaire!</h2>
+            <p>Please enter your details to proceed to the prize draw:</p>
+            <form id="details-form">
+                
+                <div class="input-group">
+                    <input type="text" id="name" required placeholder="Enter Your Full Name">
+                </div>
+                
+                <div class="input-group">
+                    <input type="text" id="location" required placeholder="Enter Your Location/City">
+                </div>
+                
+                <div class="input-group">
+                    <input type="email" id="email" required placeholder="Enter Your Gmail Address">
+                </div>
+                
+                <button type="submit" id="submit-details-btn">PROCEED TO SPIN</button>
+            </form>
+        </section>
+
+        <section id="step-3-spin" style="display: none;">
+            <h2>Good Luck! Spin the Wheel</h2>
+            <div id="wheel-container">
+                <p>Tap below to see what you've won!</p>
+                <button id="spin-btn">SPIN NOW!</button>
+            </div>
+            <p id="result-message" style="margin-top: 20px; font-weight: bold; font-size: 1.1em; color: #ffcc00;"></p>
+        </section>
+
+        <section id="step-4-reward" style="display: none;">
+            <h2 id="reward-title" style="color: #25D366; font-size: 28px;">CONGRATULATIONS!</h2>
+            <p id="prize-won" style="font-size: 1.3em; font-weight: bold; margin-bottom: 20px;"></p>
+            
+            <p style="margin-top: 30px;">To claim your prize, please contact our support team directly on WhatsApp.</p>
+            
+            <a href="#" id="whatsapp-link" target="_blank" style="text-decoration: none;">
+                 <button style="background-color: #25D366; box-shadow: 0 4px 10px rgba(37, 211, 102, 0.5);">
+                    <span style="margin-right: 10px;">📲</span> Get Your Reward via WhatsApp
+                </button>
+            </a>
+            
+            <p style="font-size: 0.8em; margin-top: 15px; color: #aaa;">Note: You must contact us within 24 hours to secure your prize.</p>
+        </section>
+
+    </main>
+
+    <script src="main.js"></script> 
+</body>
+</html>
